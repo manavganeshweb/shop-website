@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flipcard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responce.css">
+</head>
+
+<body>
+    <header id="main-header">
+        <div class="logo"><img src="assets/logo.png" alt=""></div>
+        <div id="navbar">
+            <ul class="bar">
+                <div class="unbar"><img src="assets/menu1.png" alt=""></div>
+                <li ><a class="ac" href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contect.html">Contect</a></li>
+                <li><a href="cart.html"><img class="shop-bg" width="20px" src="assets/shopping-bag (1).png " alt=""></a></li>
+            </ul>
+        </div>
+        <div class="mobil">
+            <img class="active" width="20px" src="assets/menu.png" alt="">
+            <a href="cart.html"><img width="20px" src="assets/shopping-bag (1).png " alt=""></a>
+
+        </div>
+    </header>
+
+    <section id="front">
+        <div class="headline">
+            <h1>Outfit</h1>
+            <h2>That Speaks for you</h2>
+            <button><a href="shop.html">Shop Now</a></button>
+        </div>
+    </section>
+
+
+    <section class="category">
+
+        <h1>Shop By Category</h1>
+        <div class="c-2">
+            <div class="top">
+                <img src="assets/top.avif" alt="">
+                <button>Top Wear</button>
+            </div>
+            <div class="bottom">
+                <img src="assets/bottom.avif" alt="">
+                <button>Bottom Waer</button>
+            </div>
+        </div>
+        </div>
+
+    </section>
+
+
+    <section>
+        <h1>Explore the Collection</h1>
+
+        <div class="card-list ">
+           <div class="card" onclick="openProduct( 'assets/shirt/shirt1.webp', 
+  ['assets/shirt/detail/shirt 1.1.webp','assets/shirt/detail/shirt 1.2.webp','assets/shirt/detail/shirt 1.3.webp']
+)">
+                <img class="shirt" src="assets/shirt/shirt1.webp" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+            <div class="card" onclick="openProduct( 'assets/shirt/shirt2.jpg', 
+  ['assets/shirt/detail/shirt 2.1.webp','assets/shirt/detail/shirt 2.2.webp','assets/shirt/detail/shirt 2.3.webp']
+)">
+                <img class="shirt" src="assets/shirt/shirt2.jpg" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+            <div class="card" onclick="openProduct( 'assets/shirt/shirt3.webp', 
+  ['assets/shirt/detail/shirt 3.1.webp','assets/shirt/detail/shirt 3.2.webp','assets/shirt/detail/shirt 3.3.webp']
+)">
+                <img class="shirt" src="assets/shirt/shirt3.webp" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+            <div class="card" onclick="openProduct('assets/shirt/shirt4.jpg', 
+  ['assets/shirt/detail/shirt 4.1.webp','assets/shirt/detail/shirt 4.2.webp','assets/shirt/detail/shirt 4.3.webp']
+)">
+                <img class="shirt" src="assets/shirt/shirt4.jpg" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+            <div class="card"onclick="openProduct('assets/shirt/shirt5.jpg', 
+  ['assets/shirt/detail/shirt 5.1.webp','assets/shirt/detail/shirt 5.2.webp','assets/shirt/detail/shirt 5.3.webp']
+)">
+                <img class="shirt" src="assets/shirt/shirt5.jpg" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+            <div class="card"onclick="openProduct('assets/shirt/shirt 7.webp', 
+  ['assets/shirt/detail/shirt 7.1.webp','assets/shirt/detail/shirt 7.2.webp','assets/shirt/detail/shirt 7.3.webp']
+)">
+                <img class="shirt" src="assets/shirt/shirt 7.webp" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+            <div class="card" onclick="openProduct('assets/shirt/shirt7.jpg', 
+  ['assets/shirt/detail/shirt 3.1.webp','assets/shirt/detail/shirt 3.2.webp','assets/shirt/detail/shirt 1.3.webp']
+)">
+                <img class="shirt" src="assets/shirt/shirt7.jpg" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+
+        </div>
+        <div class="card-list bottom">
+            <div class="card"onclick="openProduct('assets/shirt/jeans1.webp', 
+  ['assets/shirt/detail/jeans 1.1.webp','assets/shirt/detail/jeans 1.2.webp','assets/shirt/detail/jeans 1.3.webp']
+)">
+                <img class="pent" src="assets/shirt/jeans1.webp" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+            <div class="card" onclick="openProduct('assets/shirt/jeans2.jpg', 
+  ['assets/shirt/detail/jeans 2.1.webp','assets/shirt/detail/jeans 2.2.webp','assets/shirt/detail/jeans 2.3.webp']
+)">
+                <img class="pent" src="assets/shirt/jeans2.jpg" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+            <div class="card" onclick="openProduct('assets/shirt/jeans5.webp', 
+  ['assets/shirt/detail/jeans 5.1.webp','assets/shirt/detail/jeans 5.2.webp','assets/shirt/detail/jeans 5.3.webp']
+)">
+                <img class="pent" src="assets/shirt/jeans5.webp" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+            <div class="card" onclick="openProduct('assets/shirt/jeans4.jpg', 
+  ['assets/shirt/detail/jeans 4.1.webp','assets/shirt/detail/jeans 4.2.webp','assets/shirt/detail/jeans 4.3.webp']
+)">
+                <img class="pent" src="assets/shirt/jeans4.jpg" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+            <div class="card" onclick="openProduct('assets/shirt/f7.jpg', 
+  ['assets/shirt/detail/jeans 4.1.webp','assets/shirt/detail/jeans 4.2.webp','assets/shirt/detail/jeans 4.3.webp']
+)">
+                <img class="pent" src="assets/shirt/f7.jpg" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img src="assets/star.png" alt=""></i>
+                        <i><img src="assets/star.png" alt=""></i>
+                        <i><img src="assets/star.png" alt=""></i>
+                        <i><img src="assets/star.png" alt=""></i>
+                        <i><img src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+            <div class="card" onclick="openProduct(  'assets/shirt/jeans 6.webp', 
+  ['assets/shirt/detail/jeans 6.1.webp','assets/shirt/detail/jeans 6.2.webp','assets/shirt/detail/jeans 6.3.webp']
+)">
+                <img class="pent" src="assets/shirt/jeans 6.webp" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <section>
+        <div class="offers video-background ">
+            <video autoplay muted loop playsinline>
+                <source src="assets/file.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+            </video>
+            <h2>Best Offer</h2>
+            <h1>Up to 70% Off - All T-Shirts </h1>
+            <button class="normal">Explore More</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="logo"><img src="assets/logo.png" alt=""></div>
+        <div class="f-info">
+            <div class="col">
+                <h4>Products</h4>
+                <ul>
+                    <li>Shirt</li>
+                    <li>T-Shirt</li>
+                    <li>Pent</li>
+                    <li>Jeans</li>
+                    <li>Bottom wear</li>
+                    <li>Half-pent</li>
+                    <li>trouser</li>
+                </ul>
+            </div>
+
+            <div class="col">
+                <h4>About</h4>
+                <ul>
+                    <li>About us</li>
+                    <li>Delivery Info</li>
+                    <li>Privacy policy</li>
+                    <li>Terms & Conditions</li>
+                    <li>contect us</li>
+                </ul>
+            </div>
+            <div class="col col-1">
+                <h4>Install App</h4>
+                <ul>
+                    <li>From App Store or Google Play Store</li>
+                </ul>
+                <div class="dw">
+                    <div class="ip">
+                        <img src="assets/apple.png" alt="">
+                        <p>App Store</p>
+                    </div>
+                    <div class="ip">
+                        <img src="assets/play.png" alt="">
+                        <p>Play Store</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cpy">© 2025 MyFashionStore Flipcard. Designed & Developed in India.</div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responce.css">
+</head>
+
+<body>
+    <header id="main-header">
+        <div class="logo"><img src="assets/logo.png" alt=""></div>
+        <div id="navbar">
+            <ul class="bar">
+                <div class="unbar"><img src="assets/menu1.png" alt=""></div>
+                <li><a href="index.html">Home</a></li>
+                <li><a class="ac shop" href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contect.html">Contect</a></li>
+                <li><a href="cart.html"><img class="shop-bg" width="20px" src="assets/shopping-bag (1).png "
+                            alt=""></a></li>
+            </ul>
+        </div>
+        <div class="mobil">
+            <img class="active" width="20px" src="assets/menu.png" alt="">
+            <a href="cart.html"><img width="20px" src="assets/shopping-bag (1).png " alt=""></a>
+
+        </div>
+    </header>
+
+    <section>
+        <div class="product">
+            <div class="imgs">
+                <div class="l-i">
+                    <img class="main-img" width="100%" src="" alt="">
+                    <div class="s-i-g">
+                        <div class="s-i"><img class="small-img" width="100%" src="" alt=""></div>
+                        <div class="s-i"><img class="small-img" width="100%" src="" alt=""></div>
+                        <div class="s-i"><img class="small-img" width="100%" src="" alt=""></div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="detail">
+                <h2>I'm a Product</h2>
+                <h4>SKU: 0008</h4>
+                <h1>$150.00Price</h1>
+                <select>
+                    <option value="" selected disabled hidden>select size</option>
+                    <option>small</option>
+                    <option>medium</option>
+                    <option>X-L</option>
+                    <option>XX-L</option>
+                </select>
+
+                <input type="number" value="1" min="1">
+                <div class="btn">
+                    <button class="normal">Add To Cart</button>
+                    <button class="normal">Buy Now</button>
+                </div>
+                <h4>Product Info</h4>
+                <p>I'm a product detail. I'm a great place to add more information about your product such as sizing,
+                    material, care and cleaning instructions. This is also a great space to write what makes this
+                    product
+                    special and how your customers can benefit from this item. Buyers like to know what they’re getting
+                    before they purchase, so give them as much information as possible so they can buy with confidence
+                    and
+                    certainty.</p>
+            </div>
+        </div>
+
+        </div>
+    </section>
+
+    <section>
+        <div class="reviews-container">
+            <div class="review-summary">
+                <h2>Reviews</h2>
+                <div>★★★★★ <span>5.0</span></div>
+                <h4>Based on 2 review</h4>
+            </div>
+            <div class="rating-bars">
+                <div class="rating-row five">
+                    <span>5 stars</span>
+                    <div class="bar-f">
+                    </div>
+                    <span>2</span>
+                </div>
+                <div class="rating-row ">
+                    <span>4 stars</span>
+                    <div class="bar-f">
+                    </div>
+                    <span>0</span>
+                </div>
+                <div class="rating-row ">
+                    <span>3 stars</span>
+                    <div class="bar-f">
+                    </div>
+                    <span>0</span>
+                </div>
+                <div class="rating-row ">
+                    <span>2 stars</span>
+                    <div class="bar-f">
+                    </div>
+                    <span>0</span>
+                </div>
+                <div class="rating-row ">
+                    <span>1 stars</span>
+                    <div class="bar-f">
+                    </div>
+                    <span>0</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="description">
+            <h2>Product Description</h2>
+            <P>I'm a product description. This is a great place to "sell" your product and grab buyers' attention.
+                Describe your product clearly and concisely. Use unique keywords. Write your own description instead of
+                using manufacturers' copy.</P>
+
+        </div>
+    </section>
+
+
+    <section class="relate">
+        <h2>Related </h2>
+        <div class="card-list top">
+
+            <div class="card" onclick="openProduct( 'assets/shirt/shirt2.jpg', 
+  ['assets/shirt/detail/shirt 2.1.webp','assets/shirt/detail/shirt 2.2.webp','assets/shirt/detail/shirt 2.3.webp']
+)">
+                <img class="shirt" src="assets/shirt/shirt2.jpg" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+            <div class="card" onclick="openProduct( 'assets/shirt/shirt3.webp', 
+  ['assets/shirt/detail/shirt 3.1.webp','assets/shirt/detail/shirt 3.2.webp','assets/shirt/detail/shirt 3.3.webp']
+)">
+                <img class="shirt" src="assets/shirt/shirt3.webp" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+            <div class="card" onclick="openProduct('assets/shirt/shirt4.jpg', 
+  ['assets/shirt/detail/shirt 4.1.webp','assets/shirt/detail/shirt 4.2.webp','assets/shirt/detail/shirt 4.3.webp']
+)">
+                <img class="shirt" src="assets/shirt/shirt4.jpg" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+            <div class="card" onclick="openProduct('assets/shirt/shirt5.jpg', 
+  ['assets/shirt/detail/shirt 5.1.webp','assets/shirt/detail/shirt 5.2.webp','assets/shirt/detail/shirt 5.3.webp']
+)">
+                <img class="shirt" src="assets/shirt/shirt5.jpg" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+            <div class="card" onclick="openProduct('assets/shirt/shirt 7.webp', 
+  ['assets/shirt/detail/shirt 7.1.webp','assets/shirt/detail/shirt 7.2.webp','assets/shirt/detail/shirt 7.3.webp']
+)">
+                <img class="shirt" src="assets/shirt/shirt 7.webp" alt="">
+                <div class="disc">
+                    <span>ROYAL</span>
+                    <h4>formal shirt</h4>
+                    <div class="star">
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                        <i><img width="20px" src="assets/star.png" alt=""></i>
+                    </div>
+                    <h4>$75</h4>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="logo"><img src="assets/logo.png" alt=""></div>
+        <div class="f-info">
+            <div class="col">
+                <h4>Products</h4>
+                <ul>
+                    <li>Shirt</li>
+                    <li>T-Shirt</li>
+                    <li>Pent</li>
+                    <li>Jeans</li>
+                    <li>Bottom wear</li>
+                    <li>Half-pent</li>
+                    <li>trouser</li>
+                </ul>
+            </div>
+
+            <div class="col">
+                <h4>About</h4>
+                <ul>
+                    <li>About us</li>
+                    <li>Delivery Info</li>
+                    <li>Privacy policy</li>
+                    <li>Terms & Conditions</li>
+                    <li>contect us</li>
+                </ul>
+            </div>
+            <div class="col col-1">
+                <h4>Install App</h4>
+                <ul>
+                    <li>From App Store or Google Play Store</li>
+                </ul>
+                <div class="dw">
+                    <div class="ip">
+                        <img src="assets/apple.png" alt="">
+                        <p>App Store</p>
+                    </div>
+                    <div class="ip">
+                        <img src="assets/play.png" alt="">
+                        <p>Play Store</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cpy">© 2025 MyFashionStore Flipcard. Designed & Developed in India.</div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

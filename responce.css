@@ -1,0 +1,211 @@
+
+@media (max-width:1000px) {
+  body{
+width: 100vw;
+  }
+header{
+height: 6vh;
+}
+
+
+    .bar {
+        flex-direction: column;
+        background: white;
+        position: fixed;
+        top: 0;
+        right: -300px;
+        height: 100vh;
+        width: 300px;
+    }
+
+    .unbar {
+        display: flex;
+        margin: 20px;
+    }
+
+    .bar li a {
+        font-size: 40px;
+    }
+
+    .unbar img {
+        width: 40px;
+    }
+
+    .bar img {
+        width: 40px;
+    }
+
+    .mobil {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .shop-bg{
+        display: none;
+    }
+
+    #front{
+    background-position: top 55% left 40%;
+    height: 60vh;
+    }
+
+    .headline {
+    bottom: 35%;
+    }
+
+.c-2 {
+    display: flex;
+    gap: 110px;
+    margin: 0 10vw;
+}
+.offers {
+  padding: 0;
+}
+
+footer .dw{
+flex-direction: column;
+}
+.dw .ip{
+    width: 120px;
+}
+
+.detail *{
+    margin: 10px;
+}
+.imgs{
+    width: 45%;
+}
+.product{
+    padding: 0 45px;
+}
+
+
+.map{
+    display: flex;
+    flex-direction: column;
+}
+
+.left-c{
+    width: 80%;
+    padding: 30px;
+}
+
+}
+
+
+@media (max-width:480px){
+
+header {
+    padding: 0;
+    align-items: center;
+}
+    .logo img {
+    width: 120px;
+}
+      header nav ul {
+    flex-wrap: wrap; 
+    gap: 10px;
+  }
+
+#front {
+    background-size: cover;
+    background-position: top 60% left 48%;
+    height: 66vh;
+object-fit: cover;
+overflow-x: hidden;
+}
+
+.headline {
+
+    flex-direction: column;
+    bottom: 60%;
+    margin: 10px;
+}
+.headline h1 {
+    font-size: 65px;
+}
+
+.headline h2 {
+    font-size: 35px;
+    margin-top: -15px;
+    width: 230px;
+}
+
+.headline button {
+    width: 80px;
+    padding: 5px;
+    margin-top: 25px;
+    background: none;
+    border: 1px solid gray;
+    border-radius: 4px;
+    font-weight: bolder;
+}
+.c-2 {
+    display: flex;
+    gap: 30px;
+    margin: 0 20vw;
+    flex-direction: column;
+}
+
+.card{
+    padding: 8px;
+}
+.card .shirt,
+.card .pent {
+    max-width: 150px
+}
+
+.offers {
+  padding: 0;
+}
+
+footer{
+    padding: 10px 0;
+}
+
+.product{
+    flex-direction: column;
+    padding: 0;
+}
+
+.imgs{
+    width: 90%;
+}
+.detail{
+    width: 100%;
+    padding: 0;
+}
+.detail *{
+    margin: 10px;
+}
+  .reviews-container {
+    flex-direction: column;
+    align-items: flex-start; 
+  }
+
+  .rating-bars {
+    margin-left: 0;
+    margin-top: 20px; 
+    width: 100%;
+  }
+.right-c iframe{
+    width: 90%;
+    height: 70%;
+}
+
+.a-1{
+    flex-direction: column;
+    padding: 10px;
+    align-items: center;
+}
+
+.a-1 img{
+    width: 95%;
+}
+
+.a-1 div{
+    padding: 10px;
+}
+
+}
