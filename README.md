@@ -35,6 +35,6 @@ This project includes product listings, a single product page with image switchi
 ## 🧑 Author
 **Manav Ganesh**  
 - 🌐 [LinkedIn](https://www.linkedin.com/in/manav-ganesh)  
-- 📧 manavganesh@gmail.com  
+- 📧 manavganeshh@gmail.com  
 
 ---
